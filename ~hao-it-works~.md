@@ -18,5 +18,7 @@ M2M stands for "Message to Message"
 
 ### AntiBreak module
 This is broken down into two things: 
+
 [1] No "Θ", because that can break a string
+
 [2] 25CharLim, limits the string to 25 chars (because Disp doesn't word wrap)
